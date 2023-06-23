@@ -1,0 +1,2 @@
+Welcome to the VIRUS wiki!
+Hello ladies and gentlemen i hope you all are doing awesome. The words  i am writing its all about peoples only for that peoples which are doing a great job in country of Pakistan. In few months there are a lot of snatching, kidnapping, muddring,and also posting very wrong and unseen videos by help of social media. I am here because of these people. I requested our CM, PM, and also our great army please stop these. It is not a joke for people. They are using others people life to show that what they can do.
